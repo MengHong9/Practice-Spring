@@ -14,5 +14,6 @@ spring:
 config:
     security:
         secret: 9ff8566842cf5cd727a3f5537b9280d561a480c6b19648c40ef4243ccf4f77b0
-        expiration: 3600000 #ms
+#        expiration: 3600000 #ms
+        expiration: 20000
 
